@@ -30,7 +30,6 @@ education:
     date_end: 2029-10-01
     show: true
     summary: |
-      - Research area: Incorrectness Logic
       - Funding: Teaching Scholarship
   - area: MEng Computer Science
     institution: University College London
