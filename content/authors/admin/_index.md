@@ -19,9 +19,8 @@ organizations:
 
 # Interests to show in About widget
 interests:
-  - Incorrectness Logic
-  - Static Analysers
   - Programming Languages
+  - Program Testing and Verification
 
 # Education to show in About widget
 education:
